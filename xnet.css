@@ -1,0 +1,14 @@
+/* شريط شبكة إتقان المشترك — ملف واحد لكل المواقع
+   على الموبايل بيلفّ على سطرين بدل ما آخر عنصر يتقطع عند الحد */
+@media (max-width:640px){
+  #netstrip,.xnet{
+    flex-wrap:wrap!important;
+    white-space:normal!important;
+    overflow-x:visible!important;
+    justify-content:center!important;
+    row-gap:5px!important;
+    padding-top:7px!important;
+    padding-bottom:9px!important;
+  }
+  #netstrip>*,.xnet>*{white-space:normal!important}
+}
