@@ -365,3 +365,4 @@ body.v-a .itqan-net { margin-top: auto !important; }
 
 /* ===== A: أرضية ١٢px لروابط شريط الشبكة ===== */
 .v-a .xnet a, .v-a .xnet span, .v-a nav[aria-label*="شبكة"] a { font-size: 12.5px !important; }
+.v-a a[style*="flex:0 0 auto"], .v-a #netstrip a, .v-a .xnet a { font-size: 12.5px !important; }
