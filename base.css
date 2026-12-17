@@ -68,4 +68,11 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     padding-block: 0;
     display: inline;
   }
+  /* 8) مساحات الإعلانات الفاضية: تcollapse بس لو فاضية فعلًا */
+  .adsx:empty, .adsx-slot:empty, [class*="ad-slot"]:empty, [class*="adslot"]:empty, [class*="ads-"]:empty {
+    min-height: 0 !important;
+    height: auto !important;
+    margin-block: 0 !important;
+    padding-block: 0 !important;
+  }
 }
