@@ -12,3 +12,6 @@
   }
   #netstrip>*,.xnet>*{white-space:normal!important}
 }
+
+/* حد أدنى 12px لشريط الشبكة */
+.xnet,.xnet b,.xnet a,.xnet span{font-size:12px !important}
