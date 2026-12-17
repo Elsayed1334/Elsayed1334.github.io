@@ -6,3 +6,5 @@ body.v-a .itqan-net{margin-top:auto !important}
 /* سلوت إعلان بإطار فاضي = مساحة ميتة: يتشال من العرض */
 .v-a .adsx:has(> .adsx-slot > iframe[src=""]){display:none !important}
 .v-a .adsx:has(> iframe[src=""]){display:none !important}
+/* سلوت إطاره بدون src (مش محمّل) = مساحة ميتة */
+.v-a .adsx:has(iframe:not([src])){display:none !important}
