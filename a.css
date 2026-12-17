@@ -362,3 +362,6 @@ h1 { font-size: clamp(27px, 5vw, 42px); line-height: 1.35; margin: 0 0 10px; }
 body.v-a { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
 body.v-a > main { flex: 1 1 auto; }
 body.v-a .itqan-net { margin-top: auto !important; }
+
+/* ===== A: أرضية ١٢px لروابط شريط الشبكة ===== */
+.v-a .xnet a, .v-a .xnet span, .v-a nav[aria-label*="شبكة"] a { font-size: 12.5px !important; }
