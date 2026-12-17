@@ -43,4 +43,29 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     flex-wrap: wrap;
   }
   header > *, .header > *, .topbar > *, .site-header > * { max-width: 100%; }
+
+  /* 6) جولة ٢: حملة النص الصغير المتبقي (عناصر inline بدون كلاس + كلاسات المواقع) */
+  span, b, i, em, strong, small, cite, time, sup, sub, mark, abbr, code, kbd, s, u, q, dfn {
+    font-size: max(12px, 1em) !important;
+  }
+  .tsub, .nen, .lbl, .tpl, .tgroup, .plat, .cur, .brand-sub, .en, .ar, .origlbl,
+  .cnum, .lb, .empty, .themebtn, .langbtn, .no, .offi, .freq, .satname {
+    font-size: max(12px, 1em) !important;
+  }
+
+  /* 7) جولة ٢: أهداف اللمس — الحشو مش تكبير الخط */
+  a, button, [role="button"] { display: inline-flex; align-items: center; justify-content: center; }
+  a:not([class]), a.open, button.langbtn, button.tpl, button.btn, .themebtn {
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding-block: 8px;
+    padding-inline: 6px;
+  }
+  /* روابط النص جوه المتن: مساحة اللمس من السطر نفسه، مش بلوك ٤٤px */
+  p a, li a, td a, dd a, .prose a, .desc a, .txt a, .card p a, .hero p a {
+    min-height: 0 !important;
+    min-width: 0 !important;
+    padding-block: 0;
+    display: inline;
+  }
 }
