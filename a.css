@@ -3,3 +3,6 @@ body.v-a{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 body.v-a > main{flex:1 1 auto}
 body.v-a .itqan-net{margin-top:auto !important}
 .v-a .xnet a,.v-a .xnet b,.v-a .xnet span,.v-a nav[aria-label*="شبكة"] a,.v-a #netstrip a,.v-a a[style*="flex:0 0 auto"]{font-size:12.5px !important}
+/* سلوت إعلان بإطار فاضي = مساحة ميتة: يتشال من العرض */
+.v-a .adsx:has(> .adsx-slot > iframe[src=""]){display:none !important}
+.v-a .adsx:has(> iframe[src=""]){display:none !important}
