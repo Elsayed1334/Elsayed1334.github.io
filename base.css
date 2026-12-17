@@ -21,7 +21,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .small, .meta, .sub, .subtitle, .note, .hint, .date, .time, .tag, .tags, .chip, .chips,
   .badge, .badges, .pill, .pills, .lvl, .label, .eyebrow, .crumb, .breadcrumb, .foot, footer,
   .muted, .src, .source, .count, .stat, .stats,
-  [class*="badge"], [class*="tag"], [class*="chip"], [class*="pill"], [class*="meta"], [class*="sub-"] {
+  [class*="badge"], [class*="tag"], [class*="chip"], [class*="pill"], [class*="meta"], [class*="sub-"],
+  [class*="author"], [class*="freq"], [class*="sat"], [class*="cover"], [class*="mark"], [class*="bcard"],
+  [class*="card-"], .b, .b * {
     font-size: max(12px, 1em) !important;
   }
 
