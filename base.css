@@ -8,27 +8,31 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   /* 1) منع التمرير الأفقي */
   html, body { max-width: 100%; overflow-x: hidden; }
   body * { min-width: 0; }
-  img, video, iframe, embed, object, svg, canvas { max-width: 100%; height: auto; }
+  img, video, iframe, embed, object, svg, canvas { max-width: 100% !important; height: auto; }
   pre, code { max-width: 100%; overflow-x: auto; }
 
   /* 2) الجداول: سكرول داخلي بدل ما تفيض الصفحة */
-  table { max-width: 100%; }
-  .tbl, .table-wrap, .table-responsive { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .tbl, .table-wrap, .table-responsive { max-width: 100%; overflow-x: auto; }
 
-  /* 3) حد أدنى للخط: 12px للتفاصيل، 15px للمتن */
-  p, li, dd, dt, td, th, blockquote, label, figcaption { font-size: max(15px, 1em); }
-  small, .small, .meta, .sub, .subtitle, .note, .hint, .date, .time, .tag, .chip,
-  .crumb, .breadcrumb, .foot, .footer, footer, .muted, time, cite { font-size: max(12px, 1em); }
+  /* 3) حد أدنى للخط: 12px للتفاصيل والشرائح، 15px للمتن */
+  p, li, dd, dt, td, th, blockquote, label, figcaption { font-size: max(15px, 1em) !important; }
+  small, time, cite, figcaption,
+  .small, .meta, .sub, .subtitle, .note, .hint, .date, .time, .tag, .tags, .chip, .chips,
+  .badge, .badges, .pill, .pills, .lvl, .label, .eyebrow, .crumb, .breadcrumb, .foot, footer,
+  .muted, .src, .source, .count, .stat, .stats,
+  [class*="badge"], [class*="tag"], [class*="chip"], [class*="pill"], [class*="meta"], [class*="sub-"] {
+    font-size: max(12px, 1em) !important;
+  }
 
   /* 4) أهداف اللمس 44px */
   a, button, [role="button"], input, select, textarea,
-  .btn, .btn-sm, .icon-btn, .iconbtn, .tab, .chip, .pill, .toggle, .lang, .lang-btn {
-    min-height: 44px;
-    min-width: 44px;
+  .btn, .btn-sm, .btn-mini, .mini, .icon-btn, .iconbtn, .tab, .chip, .pill, .toggle, .lang, .lang-btn {
+    min-height: 44px !important;
+    min-width: 44px !important;
   }
-  a:not([class]), .link { min-width: 0; } /* روابط النص جوه الفقرات مش أزرار */
-  nav a, .nav a, .prim a, .mpanel a, .links a, .menu a { display: inline-flex; align-items: center; }
+  /* روابط النص جوه الفقرات والقوائم مش أزرار: الارتفاع بس */
+  a:not([class]):not([role]), p a, li a, td a, .txt a, .desc a, .card p a { min-width: 0 !important; }
 
   /* 5) الهيدرات والأشرطة: تلفّ ولا تفيض */
   header, .header, .topbar, .top-bar, .site-header, .mihna-top, .hero, .toolbar, nav {
