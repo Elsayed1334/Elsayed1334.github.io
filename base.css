@@ -1,0 +1,40 @@
+/* شبكة إتقان — أساس الاستجابة للموبايل (ملف واحد لكل المواقع)
+   سطر واحد في كل موقع. لو حصلت مشكلة في موقع: امسح السطر من عنده بس.
+   لا يغيّر ألوان ولا خطوط الهوية — بس أحجام القراءة، أهداف اللمس، ومنع التمرير الأفقي. */
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+@media (max-width: 640px) {
+  /* 1) منع التمرير الأفقي */
+  html, body { max-width: 100%; overflow-x: hidden; }
+  body * { min-width: 0; }
+  img, video, iframe, embed, object, svg, canvas { max-width: 100%; height: auto; }
+  pre, code { max-width: 100%; overflow-x: auto; }
+
+  /* 2) الجداول: سكرول داخلي بدل ما تفيض الصفحة */
+  table { max-width: 100%; }
+  .tbl, .table-wrap, .table-responsive { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+  /* 3) حد أدنى للخط: 12px للتفاصيل، 15px للمتن */
+  p, li, dd, dt, td, th, blockquote, label, figcaption { font-size: max(15px, 1em); }
+  small, .small, .meta, .sub, .subtitle, .note, .hint, .date, .time, .tag, .chip,
+  .crumb, .breadcrumb, .foot, .footer, footer, .muted, time, cite { font-size: max(12px, 1em); }
+
+  /* 4) أهداف اللمس 44px */
+  a, button, [role="button"], input, select, textarea,
+  .btn, .btn-sm, .icon-btn, .iconbtn, .tab, .chip, .pill, .toggle, .lang, .lang-btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  a:not([class]), .link { min-width: 0; } /* روابط النص جوه الفقرات مش أزرار */
+  nav a, .nav a, .prim a, .mpanel a, .links a, .menu a { display: inline-flex; align-items: center; }
+
+  /* 5) الهيدرات والأشرطة: تلفّ ولا تفيض */
+  header, .header, .topbar, .top-bar, .site-header, .mihna-top, .hero, .toolbar, nav {
+    max-width: 100%;
+    overflow-x: auto;
+    flex-wrap: wrap;
+  }
+  header > *, .header > *, .topbar > *, .site-header > * { max-width: 100%; }
+}
